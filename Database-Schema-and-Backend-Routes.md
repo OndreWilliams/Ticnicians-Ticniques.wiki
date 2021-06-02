@@ -48,25 +48,25 @@
 
 # Backend Routes
 ### `/`
-GET - Displays home page
+* GET - Displays home page
 ### `/signup`
-GET - Displays signup form
-POST - Submits signup form
+* GET - Displays signup form
+* POST - Submits signup form
 ### `/login`
-GET - Displays login form
-POST - Submits login form
+* GET - Displays login form
+* POST - Submits login form
 ### `/<instrumentId>`
-GET - Displays an instrument's detail page, including comment section and tradeplans
-POST - Adds a comment to an for a specific instrument
+* GET - Displays an instrument's detail page, including comment section and tradeplans
+* POST - Adds a comment to an for a specific instrument
 ### `/tradeplan`
-GET - Displays trade planning page
-POST - Creates a new trade plan for a user
+* GET - Displays trade planning page
+* POST - Creates a new trade plan for a user
 ### `/tradeplan/<id>`
-GET - Displays a trade plan details page
-PUT - Edits a trade plan for user
-DELETE - Deletes a trade plan for user
+* GET - Displays a trade plan details page
+* PUT - Edits a trade plan for user
+* DELETE - Deletes a trade plan for user
 ### `/<userId>`
-GET - Displays a user's profile page including their trade plans and subscriptions
+* GET - Displays a user's profile page including their trade plans and subscriptions
 
 
 
