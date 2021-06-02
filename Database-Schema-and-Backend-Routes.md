@@ -47,25 +47,25 @@
 | providerId       | int       | not null, fk         |
 
 # Backend Routes
-### /
+### `/`
 GET - Displays home page
-### /signup
+### `/signup`
 GET - Displays signup form
 POST - Submits signup form
-### /login
+### `/login`
 GET - Displays login form
 POST - Submits login form
-### /<instrumentId>
+### `/<instrumentId>`
 GET - Displays an instrument's detail page, including comment section and tradeplans
 POST - Adds a comment to an for a specific instrument
-### /tradeplan
+### `/tradeplan`
 GET - Displays trade planning page
 POST - Creates a new trade plan for a user
-### /tradeplan/<id>
+### `/tradeplan/<id>`
 GET - Displays a trade plan details page
 PUT - Edits a trade plan for user
 DELETE - Deletes a trade plan for user
-### /<userId>
+### `/<userId>`
 GET - Displays a user's profile page including their trade plans and subscriptions
 
 
