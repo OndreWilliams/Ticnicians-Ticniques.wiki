@@ -23,11 +23,13 @@
 * A logged in user can create, view, edit, and delete their own trading strategies in addition to plans
 * All trading plan functionality is extended to trading strategies
 * User trade plan and strategy statistics
+* A trade plan or strategy can be used to generate code for use in a trading platform
 * An admin account can delete discussion posts
 * A logged in user can "buy a coffee" for trading plan/strategy creator
 * A logged in user can add multiple images as examples of a plan/strategy
 * A logged in user can add a video demonstration for strategy
 * A logged in user can create premium trading plans/strategies and charge a fee for signals
 * Fundamental analysis page
+
 
 
