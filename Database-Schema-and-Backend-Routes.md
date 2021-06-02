@@ -16,6 +16,14 @@
 | forumId          | int       | not null, fk         |
 | comment          | varchar   | not null             |
 
+## Instruments
+
+|    column name   | data type |        details       |
+| ---------------- | --------- | -------------------- |
+| id               | int       | not null, serial, pk |
+| symbol           | varchar   | not null             |
+| name             | varchar   | not null             |
+
 ## Tradeplans
 
 |    column name   | data type |        details       |
