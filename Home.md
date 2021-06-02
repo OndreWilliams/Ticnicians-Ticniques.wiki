@@ -1,3 +1,3 @@
 Welcome to the Ticnicians-Ticniques wiki!
 
-Ticnician's Ticniques is a web app for analyzing the markets, creating and sharing trading plans and strategies, as well as discussing market matters with fellow traders.
+Ticnicians' Ticniques is a web app for analyzing the markets, creating and sharing trading plans and strategies, as well as discussing market matters with fellow traders.
