@@ -5,3 +5,5 @@ Ticnicians' Ticniques is a web app for analyzing the markets, creating and shari
 [MVP Feature List](https://github.com/OndreWilliams/Ticnicians-Ticniques/wiki/MVP-Feature-List)
 
 [Database Schema and Backend Routes](https://github.com/OndreWilliams/Ticnicians-Ticniques/wiki/Database-Schema-and-Backend-Routes)
+
+[Frontend Routes](https://github.com/OndreWilliams/Ticnicians-Ticniques/wiki/Frontend-Routes)
