@@ -15,7 +15,7 @@
 | ---------------- | --------- | -------------------- |
 | id               | int       | not null, serial, pk |
 | userId           | int       | not null, fk         |
-| instrumentsId    | int       | not null, fk         |
+| instrument_id    | int       | not null, fk         |
 | comment          | varchar   | not null             |
 
 ## Instruments
