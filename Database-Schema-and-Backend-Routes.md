@@ -31,7 +31,8 @@
 |    column name   | data type |        details       |
 | ---------------- | --------- | -------------------- |
 | id               | int       | not null, serial, pk |
-| instrumentId     | int       | not null, fk         |
+| creator_id       | int       | not null, fk         |
+| instrument_id    | int       | not null, fk         |
 | title            | varchar   | not null             |
 | description      | text      | not null             |
 | image            | varchar   | not null             |
@@ -43,8 +44,16 @@
 |    column name   | data type |        details       |
 | ---------------- | --------- | -------------------- |
 | id               | int       | not null, serial, pk |
-| subscriberId     | int       | not null, fk         |
-| providerId       | int       | not null, fk         |
+| follower_id      | int       | not null, fk         |
+| followed_id      | int       | not null, fk         |
+
+## Starred
+
+|    column name   | data type |        details       |
+| ---------------- | --------- | -------------------- |
+| follower_id      | int       | not null, fk         |
+| tradeplan_id     | int       | not null, fk         |
+
 
 # Backend Routes
 ### `api/`
