@@ -57,25 +57,23 @@
 
 # Backend Routes
 ### `api/`
-* GET - Displays home page
+* GET - Returns data for home page if data is necessary
 ### `api/signup`
-* GET - Displays signup form
 * POST - Submits signup form
 ### `api/login`
-* GET - Displays login form
 * POST - Submits login form
 ### `api/instruments/<instrumentId>`
-* GET - Displays an instrument's detail page, including comment section and tradeplans
+* GET - Returns comments and tradeplans for specified instrument
 * POST - Adds a comment to an for a specific instrument
 ### `api/tradeplan`
-* GET - Displays trade planning page
+* GET - Returns data for trade planning page if data is necessary
 * POST - Creates a new trade plan for a user
 ### `api/tradeplan/<tradeplanId>`
-* GET - Displays a trade plan details page
+* GET - Returns a trade plan's data
 * PUT - Edits a trade plan for user
 * DELETE - Deletes a trade plan for user
 ### `api/users/<userId>`
-* GET - Displays a user's profile page including their trade plans and subscriptions
+* GET - Returns a user's trade plans, subscriptions, and starred trade plans
 ### `api/tradeplan/<tradeplanId>/star`
 * POST - Add a single tradeplan to followed list
 * DELETE - Remove a single tradeplan from followed list
