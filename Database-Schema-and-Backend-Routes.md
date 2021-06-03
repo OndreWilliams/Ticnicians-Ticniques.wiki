@@ -15,7 +15,7 @@
 | ---------------- | --------- | -------------------- |
 | id               | int       | not null, serial, pk |
 | userId           | int       | not null, fk         |
-| forumId          | int       | not null, fk         |
+| instrumentsId    | int       | not null, fk         |
 | comment          | varchar   | not null             |
 
 ## Instruments
@@ -47,26 +47,30 @@
 | providerId       | int       | not null, fk         |
 
 # Backend Routes
-### `/`
+### `api/`
 * GET - Displays home page
-### `/signup`
+### `api/signup`
 * GET - Displays signup form
 * POST - Submits signup form
-### `/login`
+### `api/login`
 * GET - Displays login form
 * POST - Submits login form
-### `/<instrumentId>`
+### `api/instruments/<instrumentId>`
 * GET - Displays an instrument's detail page, including comment section and tradeplans
 * POST - Adds a comment to an for a specific instrument
-### `/tradeplan`
+### `api/tradeplan`
 * GET - Displays trade planning page
 * POST - Creates a new trade plan for a user
-### `/tradeplan/<id>`
+### `api/tradeplan/<tradeplanId>`
 * GET - Displays a trade plan details page
 * PUT - Edits a trade plan for user
 * DELETE - Deletes a trade plan for user
-### `/<userId>`
+### `api/users/<userId>`
 * GET - Displays a user's profile page including their trade plans and subscriptions
-
-
+### `api/tradeplan/<tradeplanId>/star`
+* POST - Add a single tradeplan to followed list
+* DELETE - Remove a single tradeplan from followed list
+### `api/subscribe/<userId>`
+* POST - Subscribe to a users tradeplans
+* DELETE - Unsubscribe from a users tradeplans
 
