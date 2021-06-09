@@ -20,5 +20,5 @@
 ### `/users/:userId`
 * Displays profile page
 
-### `/feed
+### `/feed`
 * Displays feed page
